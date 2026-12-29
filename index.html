@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebGIS Kecamatan Padamara</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <span class="brand-badge">GIS</span>
+      <span>Kecamatan Padamara</span>
+    </div>
+    <nav class="nav-links">
+      <button class="nav-btn active" data-target="beranda">Beranda</button>
+      <button class="nav-btn" data-target="kecamatan">Peta Kecamatan</button>
+      <button class="nav-btn" data-target="desa">Peta Desa</button>
+      <button class="nav-btn" data-target="tentang">Tentang</button>
+    </nav>  </header>
+
+  <main>
+    <!-- BERANDA -->
+    <section id="beranda" class="page active">
+      <div class="hero-banner">
+        <div class="hero-content">
+          <span class="hero-pill">Kabupaten Purbalingga</span>
+          <h1>Portal Pemetaan Wilayah Kecamatan Padamara</h1>
+          <p>Visualisasi batas administrasi, sebaran 14 desa/kelurahan, serta kondisi fasilitas wilayah berbasis QGIS.</p>
+          <div class="hero-btns">
+            <button class="btn-hero" onclick="bukaMenu('kecamatan')">Buka Peta Kecamatan</button>
+            <button class="btn-hero-alt" onclick="bukaMenu('desa')">Buka Peta Desa</button>
+            <button class="btn-hero-alt" onclick="bukaMenu('tentang')">Tentang Kami</button>
+         </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <!-- Ringkasan Angka Utama -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Total Penduduk</span>
+            <strong class="kpi-value">39.684 jiwa</strong>
+            <small class="kpi-note">Cek pembaruan BPS / Satu Data</small>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Jumlah Desa / Kelurahan</span>
+            <strong class="kpi-value">14 Wilayah</strong>
+            <small class="kpi-note">13 Desa &bull; 1 Kelurahan</small>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Luas Wilayah</span>
+            <strong class="kpi-value">17,27 km²</strong>
+            <small class="kpi-note">Setara 1.727 Ha</small>
+          </div>
+        </div>
+
+        <!-- Visi & Misi -->
+        <!-- Visi & Misi -->
+<div class="section-block">
+  <div class="two-col">
+
+    <div class="card">
+      <h2>Visi Kabupaten Purbalingga</h2>
+      <p>
+        Akselerasi Pembangunan Kolaboratif untuk
+        Purbalingga Mandiri dan Sejahtera.
+      </p>
+      <p>
+        Visi ini menjadi arah pembangunan daerah
+        yang menjadi acuan bagi Kecamatan Padamara.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Fokus Pelayanan Kecamatan Padamara</h2>
+      <ul class="clean-list">
+        <li>Pelayanan administrasi kepada masyarakat.</li>
+        <li>Penyelenggaraan pemerintahan kecamatan.</li>
+        <li>Pemberdayaan masyarakat dan desa.</li>
+        <li>Menjaga ketenteraman dan ketertiban wilayah.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+        <!-- Dashboard Informasi Wilayah: Batas + Nama Desa di Sampingnya -->
+        <div class="section-block">
+          <h2 class="center-title">Informasi Batas Wilayah</h2>
+<p class="edu-intro">
+  Kecamatan Padamara memiliki 14 desa dan kelurahan.
+  Tabel berikut menyajikan informasi batas wilayah
+  berdasarkan arah mata angin beserta desa yang berada
+  di wilayah Kecamatan Padamara.
+</p>
+
+          <div class="card">
+            <table class="border-table">
+              <thead>
+                <tr>
+                  <th>Arah Batas</th>
+                  <th>Batas Wilayah</th>
+                  <th>Desa / Kelurahan Terkait (Acuan Web)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Utara</strong></td>
+                  <td>Kecamatan Kutasari</td>
+                  <td>Karanggambas, Kalitinggar, Prigi, Purbayasa</td>
+                </tr>
+                <tr>
+                  <td><strong>Timur</strong></td>
+                  <td><em>Perlu verifikasi resmi</em></td>
+                  <td>Bojanegara, Karangsentul, Gemuruh, Dawuhan</td>
+                </tr>
+                <tr>
+                  <td><strong>Selatan</strong></td>
+                  <td><em>Perlu verifikasi resmi</em></td>
+                  <td>Karangjambe, Karangpule, Sokawera</td>
+                </tr>
+                <tr>
+                  <td><strong>Barat</strong></td>
+                  <td><em>Perlu verifikasi resmi</em></td>
+                  <td>Kalitinggar Kidul, Padamara, Mipiran</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Kondisi Pendidikan -->
+        <div class="section-block">
+          <h2 class="center-title">Kondisi Pendidikan</h2>
+          <p class="edu-intro">
+            Layanan pendidikan di Kecamatan Padamara mencakup jenjang dasar hingga menengah untuk menunjang akses belajar di 14 desa/kelurahan. Daftar nama sekolah di bawah ini perlu dilengkapi dari data resmi Kemendikdasmen/Kemenag setempat agar tidak ada yang terlewat.
+          </p>
+
+          <div class="three-col">
+            <div class="edu-box">
+              <div class="edu-head head-peach">
+                <span class="dot dot-peach"></span>
+                <h3>SD / MI</h3>
+              </div>
+              <ol class="edu-scroll-list" id="list-sd-mi"></ol>
+            </div>
+
+            <div class="edu-box">
+              <div class="edu-head head-sky">
+                <span class="dot dot-sky"></span>
+                <h3>SMP / MTs</h3>
+              </div>
+              <ol class="edu-scroll-list" id="list-smp-mts"></ol>
+            </div>
+
+            <div class="edu-box">
+              <div class="edu-head head-lavender">
+                <span class="dot dot-lavender"></span>
+                <h3>SMA / SMK / MA</h3>
+              </div>
+              <ol class="edu-scroll-list" id="list-sma-smk"></ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG (tetap sama seperti sebelumnya) -->
+    <section id="tentang" class="page">
+      <div class="about-hero">
+        <div class="about-hero-inner">
+          <h1>Tentang Portal WebGIS Kecamatan Padamara</h1>
+          <p>Mengenal sistem informasi geografis wilayah Kabupaten Purbalingga, arsitektur folder QGIS, serta panduan membaca peta.</p>
+          <button class="btn-back-light" onclick="bukaMenu('beranda')">&larr; Kembali ke Beranda</button>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="about-grid">
+          <div class="card">
+            <h2>Latar Belakang &amp; Tujuan</h2>
+            <p>Portal ini disusun untuk menggabungkan peta kecamatan dan peta per desa hasil ekspor <code>qgis2web</code> ke dalam satu antarmuka tanpa mencampur file bawaan QGIS dengan halaman utama.</p>
+            <div class="mini-boxes">
+              <div class="mini-box">
+                <strong>Akurasi Spasial</strong>
+                <span>Batas wilayah &amp; atribut tersimpan per layer.</span>
+              </div>
+              <div class="mini-box">
+                <strong>Struktur Aman</strong>
+                <span>Tiap peta berada di sub-folder <code>maps/</code>.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="guide-card">
+            <h3>Panduan Eksplorasi Peta</h3>
+            <ol class="guide-steps">
+              <li>
+                <span class="circle-num">1</span>
+                <div>
+                  <strong>Interaksi Dasar</strong>
+                  <p>Gunakan scroll mouse untuk Zoom dan drag untuk menggeser tampilan peta wilayah.</p>
+                </div>
+              </li>
+              <li>
+                <span class="circle-num">2</span>
+                <div>
+                  <strong>Informasi Detail (Pop-up)</strong>
+                  <p>Klik pada simbol sekolah atau batas desa untuk melihat detail data atribut yang muncul.</p>
+                </div>
+              </li>
+              <li>
+                <span class="circle-num">3</span>
+                <div>
+                  <strong>Kontrol Layer</strong>
+                  <p>Pilih ikon layer pada peta untuk mengganti antara peta jalan atau citra satelit sesuai kebutuhan.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <div class="feedback-shell">
+            <div class="feedback-aside">
+              <div class="mail-circle" aria-hidden="true">&#9993;</div>
+              <h3>Kirim Masukan</h3>
+              <p>Menemukan kesalahan pada koordinat peta atau memiliki saran fitur? Sampaikan langsung kepada tim pengembang kami.</p>
+              <ul class="aside-meta">
+                <li><span class="circle-icon">&#9742;</span><span>(Kantor Kecamatan Padamara)</span></li>
+                <li><span class="circle-icon">!</span><em>Data diupdate secara berkala.</em></li>
+              </ul>
+              <div class="disclaimer-box">
+                <span class="disclaimer-title">PENYANGKALAN (DISCLAIMER):</span>
+                <p>Peta ini bertujuan untuk penyajian informasi geografis dan bukan merupakan dokumen hukum sah mengenai batas wilayah administrasi secara final.</p>
+              </div>
+            </div>
+
+            <form class="feedback-form" onsubmit="kirimMasukan(event)">
+              <div class="form-row">
+                <div>
+                  <label for="nama-pengirim">Nama Pengirim</label>
+                  <input id="nama-pengirim" type="text" placeholder="Nama lengkap..." required />
+                </div>
+                <div>
+                  <label for="email-pengirim">Email Aktif</label>
+                  <input id="email-pengirim" type="email" placeholder="email@contoh.com" required />
+                </div>
+              </div>
+              <label for="subjek-masukan">Subjek</label>
+              <select id="subjek-masukan" required>
+                <option value="Koreksi Titik Peta (Sekolah/Desa)">Koreksi Titik Peta (Sekolah/Desa)</option>
+                <option value="Pembaruan Batas & Data Wilayah">Pembaruan Batas &amp; Data Wilayah</option>
+                <option value="Saran Fitur WebGIS">Saran Fitur WebGIS</option>
+              </select>
+              <label for="pesan-masukan">Detail Pesan</label>
+              <textarea id="pesan-masukan" rows="4" placeholder="Tuliskan masukan atau laporan Anda di sini..." required></textarea>
+              <button type="submit" class="btn-submit">Kirim Masukan &#10148;</button>
+              <p id="status-masukan" class="status-msg"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PETA KECAMATAN -->
+    <section id="kecamatan" class="page">
+      <div class="container">
+        <div class="page-head-row">
+          <div>
+            <h2>Peta Kecamatan Padamara</h2>
+            <p>Menampilkan batas wilayah kecamatan beserta nama desa/kelurahan di wilayahnya.</p>
+          </div>
+          <button class="btn-back" onclick="bukaMenu('beranda')">&larr; Kembali ke Beranda</button>
+        </div>
+        <div class="map-box">
+          <iframe id="frame-kecamatan" src="" title="Peta Kecamatan" class="map-frame"></iframe>
+          <div id="placeholder-kecamatan" class="map-placeholder">
+            <strong>Peta Kecamatan Belum Dihubungkan</strong>
+            <small>Letakkan hasil ekspor qgis2web di <code>maps/kecamatan/index.html</code> lalu aktifkan di <code>script.js</code>.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PETA DESA -->
+    <section id="desa" class="page">
+      <div class="container">
+        <div class="page-head-row">
+          <div>
+            <h2>Daftar Desa &amp; Kelurahan</h2>
+            <p>Pilih salah satu desa untuk melihat ringkasan data dan peta tematiknya.</p>
+          </div>
+          <button class="btn-back" onclick="bukaMenu('beranda')">&larr; Kembali ke Beranda</button>
+        </div>
+
+        <div class="desa-cards-grid" id="desa-cards-grid"></div>
+
+        <div class="card detail-panel" id="detail-desa-panel">
+          <div class="detail-top">
+            <div>
+              <h3 id="judul-desa">Pilih desa di atas</h3>
+              <p id="deskripsi-desa">Klik salah satu kartu desa untuk menampilkan data dan peta.</p>
+            </div>
+            <input type="text" id="search-desa" placeholder="Filter nama desa..." onkeyup="filterDesa()" />
+          </div>
+
+          <div class="meta-row" id="meta-desa" style="display: none;">
+            <div class="meta-chip"><span>Luas</span><strong id="luas-desa">-</strong></div>
+            <div class="meta-chip"><span>Penduduk</span><strong id="penduduk-desa">-</strong></div>
+            <div class="meta-chip"><span>Status Peta</span><strong id="status-peta">-</strong></div>
+          </div>
+
+          <div class="map-box small">
+            <iframe id="frame-desa" src="" title="Peta Desa" class="map-frame"></iframe>
+            <div id="placeholder-desa" class="map-placeholder">
+              <strong id="teks-placeholder-desa">Peta desa akan muncul di sini setelah dipilih.</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>2026 Portal WebGIS Kecamatan Padamara, Kabupaten Purbalingga &bull; Struktur siap sambung QGIS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+var json_t_RumahSaya_16 = {"type":"FeatureCollection","name":"t_RumahSaya_16","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"xy_coordinate_resolution":1e-06,"features":[{"type":"Feature","properties":{"id":"1","Nama":"Rumah Kafita","Alamat":"Desa Mipiran RT 07 RW 03"},"geometry":{"type":"Point","coordinates":[109.295812,-7.363219]}}]}
