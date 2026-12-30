@@ -51,7 +51,7 @@ body {
   gap: 10px;
   font-weight: 700;
   color: var(--green-dark);
-  flex: 1;
+  flex: 0 1 auto;
 }
 
 .brand-badge {
@@ -1024,7 +1024,7 @@ textarea:focus {
 
 /* Hamburger Menu */
 .menu-toggle {
-  display: none;
+  display: block;
   background: var(--green-soft);
   color: var(--green-dark);
   border: none;
@@ -1032,36 +1032,30 @@ textarea:focus {
   padding: 7px 12px;
   font-size: 22px;
   cursor: pointer;
-  margin-left: auto;
   flex-shrink: 0;
+  margin-left: 20px;
 }
 
-@media (max-width: 768px) {
-  .navbar {
-    flex-wrap: wrap;
-    padding: 12px 20px;
-  }
-
-  .menu-toggle {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    gap: 5px;
-    padding-top: 12px;
-  }
-
-  .nav-links.show {
-    display: flex;
-  }
-
-  .nav-btn {
-    width: 100%;
-    text-align: left;
-  }
+.nav-links {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 20px;
+  width: 220px;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.1);
 }
 
+.nav-links.show {
+  display: flex;
+}
 
+.nav-btn {
+  width: 100%;
+  text-align: left;
+}
