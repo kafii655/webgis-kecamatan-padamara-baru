@@ -952,10 +952,12 @@ textarea:focus {
 
 @media (max-width: 820px) {
   .navbar {
-    padding: 12px 16px;
-    flex-direction: column;
-    gap: 12px;
-  }
+  padding: 12px 16px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
 
   .nav-links {
     justify-content: center;
@@ -1024,7 +1026,7 @@ textarea:focus {
 
 /* Hamburger Menu */
 .menu-toggle {
-  display: block;
+  display: none;
   background: var(--green-soft);
   color: var(--green-dark);
   border: none;
@@ -1033,29 +1035,36 @@ textarea:focus {
   font-size: 22px;
   cursor: pointer;
   flex-shrink: 0;
-  margin-left: 20px;
+  margin-left: auto;
 }
 
-.nav-links {
-  display: none;
-  position: absolute;
-  top: 100%;
-  right: 20px;
-  width: 220px;
-  flex-direction: column;
-  gap: 5px;
-  padding: 12px;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(0,0,0,.1);
-}
+/* Tampilan HP */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
 
-.nav-links.show {
-  display: flex;
-}
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    width: 220px;
+    flex-direction: column;
+    gap: 5px;
+    padding: 12px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+  }
 
-.nav-btn {
-  width: 100%;
-  text-align: left;
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-btn {
+    width: 100%;
+    text-align: left;
+  }
 }
