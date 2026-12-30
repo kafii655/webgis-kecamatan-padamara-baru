@@ -165,16 +165,11 @@ body {
   transition: .25s;
 }
 
-.btn-hero {
+.btn-hero,
+.btn-hero-alt {
   background: #e3efe9;
   color: #213c32;
   border: none;
-}
-
-.btn-hero-alt {
-  background: transparent;
-  color: white;
-  border: 1px solid rgba(255,255,255,.55);
 }
 
 .btn-hero:hover,
