@@ -7,17 +7,25 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="navbar">
-    <div class="brand">
-      <span class="brand-badge">GIS</span>
-      <span>Kecamatan Padamara</span>
-    </div>
-    <nav class="nav-links">
-      <button class="nav-btn active" data-target="beranda">Beranda</button>
-      <button class="nav-btn" data-target="kecamatan">Peta Kecamatan</button>
-      <button class="nav-btn" data-target="desa">Peta Desa</button>
-      <button class="nav-btn" data-target="tentang">Tentang</button>
-    </nav>  </header>
+  
+<header class="navbar">
+  <div class="brand">
+    <span class="brand-badge">GIS</span>
+    <span>Kecamatan Padamara</span>
+  </div>
+
+  <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu">
+    ☰
+  </button>
+
+  <nav class="nav-links" id="nav-links">
+    <button class="nav-btn active" data-target="beranda">Beranda</button>
+    <button class="nav-btn" data-target="kecamatan">Peta Kecamatan</button>
+    <button class="nav-btn" data-target="desa">Peta Desa</button>
+    <button class="nav-btn" data-target="tentang">Tentang</button>
+  </nav>
+</header>
+
 
   <main>
     <!-- BERANDA -->
@@ -323,9 +331,33 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <p>2026 Portal WebGIS Kecamatan Padamara, Kabupaten Purbalingga &bull; Struktur siap sambung QGIS</p>
-  </footer>
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>WebGIS Kecamatan Padamara</h3>
+      <p>Media informasi geografis dan wilayah Kecamatan Padamara, Kabupaten Purbalingga, Jawa Tengah.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Navigasi</h3>
+      <a href="#" onclick="bukaMenu('beranda'); return false;">Beranda</a>
+      <a href="#" onclick="bukaMenu('kecamatan'); return false;">Peta Kecamatan</a>
+      <a href="#" onclick="bukaMenu('desa'); return false;">Peta Desa</a>
+      <a href="#" onclick="bukaMenu('tentang'); return false;">Tentang</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Informasi Wilayah</h3>
+      <p>Kecamatan Padamara</p>
+      <p>Kabupaten Purbalingga</p>
+      <p>Jawa Tengah</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 WebGIS Kecamatan Padamara. All Rights Reserved.</p>
+  </div>
+</footer>
 
   <script src="script.js"></script>
 </body>
