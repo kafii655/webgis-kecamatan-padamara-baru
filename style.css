@@ -51,6 +51,7 @@ body {
   gap: 10px;
   font-weight: 700;
   color: var(--green-dark);
+  flex: 1;
 }
 
 .brand-badge {
