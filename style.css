@@ -1023,7 +1023,27 @@ textarea:focus {
   transform: translateY(0);
 }
 
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none;
+  }
 
+  .nav-links {
+    display: flex;
+    position: static;
+    width: auto;
+    flex-direction: row;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .nav-btn {
+    width: auto;
+    text-align: center;
+  }
+}
 /* Hamburger Menu */
 .menu-toggle {
   display: none;
